@@ -1,0 +1,63 @@
+# =============================================================
+# .gitignore — AI-Powered Fake News Detection
+# =============================================================
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Raw dataset files (too large for GitHub, 44MB+) ──────────
+data/raw/Fake.csv
+data/raw/True.csv
+
+# ── Large processed CSVs (160MB+) ────────────────────────────
+data/processed/*.csv
+
+# ── Large model files (keep small ones, ignore large) ─────────
+models/knn.pkl
+models/random_forest.pkl
+
+# ── Keep small models and vectorizers ─────────────────────────
+# models/logistic_regression.pkl   ← kept (38 KB)
+# models/mlp.pkl                   ← kept (38 KB)
+# models/tfidf_vectorizer.pkl      ← kept (64 KB)
+# models/bow_vectorizer.pkl        ← kept (44 KB)
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Temporary files ───────────────────────────────────────────
+*.tmp
+*.bak
+src/_get_stats.py
+src/_run_predict_demo.py
+src/_finalize_training.py

@@ -1,0 +1,5 @@
+Model,Train Acc %,Test Acc %,Train Time (s),Gap %
+Random Forest,100.0,99.6761,69.604,0.32
+Multi-Layer Perceptron,99.919,99.1837,1826.19,0.74
+Logistic Regression,99.3522,99.0412,1.364,0.31
+K-Nearest Neighbors,54.7519,51.0495,0.25,3.7
